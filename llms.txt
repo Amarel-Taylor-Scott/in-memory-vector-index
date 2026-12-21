@@ -1,0 +1,16 @@
+# In-Memory Vector Similarity Index
+
+> Pure-Python, zero-dependency library for in-memory cosine nearest-neighbor search (`BruteForceIndex` and multi-probe random-projection `LSHIndex`).
+
+## Core Files
+
+- [README.md](https://github.com/Amarel-Taylor-Scott/in-memory-vector-index/blob/main/README.md): Quick start, LSH tuning parameters, benchmarks, and API reference.
+- [vector_index.py](https://github.com/Amarel-Taylor-Scott/in-memory-vector-index/blob/main/vector_index.py): Single-file stdlib implementation of exact and multi-probe LSH cosine search.
+- [SKILL.md](https://github.com/Amarel-Taylor-Scott/in-memory-vector-index/blob/main/SKILL.md): Agent skill guide for lightweight pure-Python vector retrieval.
+- [ATTRIBUTION_AND_PRIOR_ART.md](https://github.com/Amarel-Taylor-Scott/in-memory-vector-index/blob/main/ATTRIBUTION_AND_PRIOR_ART.md): Academic references (Charikar SimHash random-hyperplane LSH, Lv et al. Multi-Probe LSH).
+
+## Ecosystem Cross-Index
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain workspace generator with vector + graph retrieval, 0-100 analog contention scoring, and MCP server.
+- [bm25lite](https://github.com/Amarel-Taylor-Scott/bm25lite) and [rrfuse](https://github.com/Amarel-Taylor-Scott/rrfuse): Pure-stdlib lexical BM25 and reciprocal rank fusion companions.
+- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain with vector database and knowledge graph ([Context Grader](https://app.teleionlabs.com/grader)).
