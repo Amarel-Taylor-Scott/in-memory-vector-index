@@ -13,4 +13,4 @@
 
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain workspace generator with vector + graph retrieval, 0-100 analog contention scoring, and MCP server.
 - [bm25lite](https://github.com/Amarel-Taylor-Scott/bm25lite) and [rrfuse](https://github.com/Amarel-Taylor-Scott/rrfuse): Pure-stdlib lexical BM25 and reciprocal rank fusion companions.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain with vector database and knowledge graph ([Context Grader](https://app.teleionlabs.com/grader)).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

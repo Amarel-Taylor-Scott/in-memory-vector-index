@@ -146,7 +146,7 @@ exact-match bucket is empty (multi-probe LSH).
 
 - **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Org Brain workspace generator with deterministic feature-hashing embeddings, recursive-CTE graphs, `0-100` analog scoring, RFC 8785 delta sync, and STDIO/HTTP MCP server.
 - **[bm25lite](https://github.com/Amarel-Taylor-Scott/bm25lite)** and **[rrfuse](https://github.com/Amarel-Taylor-Scott/rrfuse)** (MIT): Pure-stdlib lexical BM25 and reciprocal rank fusion companions for hybrid search.
-- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with live vector database, knowledge graph, and interactive [Context Grader](https://app.teleionlabs.com/grader).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 - See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and academic citations.
 
 ---

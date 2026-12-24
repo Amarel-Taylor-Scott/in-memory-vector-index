@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index", "to": "github:Amarel-Taylor-Scott/rrfuse", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#benchmark", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#design-notes", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#ecosystem-and-org-brain-integration", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#install", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#lsh-approximate-faster", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/README.md#lshindex", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/SKILL.md", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/benchmark.py", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/test_vector_index.py", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/in-memory-vector-index/vector_index.py", "to": "github:Amarel-Taylor-Scott/in-memory-vector-index", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
