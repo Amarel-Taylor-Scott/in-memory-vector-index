@@ -26,7 +26,7 @@ python3 benchmark.py
 
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Org Brain workspace generator with deterministic feature-hashing embeddings, recursive-CTE graphs, 0-100 analog scoring, and STDIO/HTTP MCP server.
 - [bm25lite](https://github.com/Amarel-Taylor-Scott/bm25lite) and [rrfuse](https://github.com/Amarel-Taylor-Scott/rrfuse): Pure-stdlib BM25 lexical search and reciprocal rank fusion companions.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Org Brain with live vector database and knowledge graph (`https://app.teleionlabs.com/grader`).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 
 ## Verification
 
